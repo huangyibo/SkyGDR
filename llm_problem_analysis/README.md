@@ -1,6 +1,9 @@
 # NVLink + Decode HBM/KV-Cache Contention Benchmarks
 
-This repository contains four CUDA microbenchmarks for studying GPU-memory
+For the bidirectional HBM and NVLink sweep in GPUWeaver Figure 3, see
+[hbm_nvlink_contention](hbm_nvlink_contention/).
+
+This directory also contains four CUDA microbenchmarks for studying GPU-memory
 contention in LLM serving, especially prefill/decode disaggregation.
 
 The target scenario is:

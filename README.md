@@ -21,6 +21,8 @@ Two contention patterns are especially important:
 
 - **GPU memory contention:** NVLink DMA traffic and local GPU memory access
   compete for HBM/L2-side resources, so communication can silently slow compute.
+  The [Figure 3 microbenchmark](llm_problem_analysis/hbm_nvlink_contention/)
+  includes the CUDA code, H100 measurements, and a script to redraw both heatmaps.
 - **PCIe contention:** GPUDirect RDMA and host-device copies share PCIe paths,
   so latency-critical KV transfer can be delayed by background KV offload.
 
